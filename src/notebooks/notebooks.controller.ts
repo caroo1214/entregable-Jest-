@@ -21,7 +21,7 @@ export class NotebooksController {
       return await this.notebooksService.findAll();
     } catch (error) {
       throw new HttpException(
-        'Error retrieving notebooks',
+        'Error devolviendo notebooks',
         HttpStatus.INTERNAL_SERVER_ERROR,
       );
     }
@@ -33,7 +33,7 @@ export class NotebooksController {
       return await this.notebooksService.create(createNotebookDto);
     } catch (error) {
       throw new HttpException(
-        'Error creating notebook',
+        'Error creando notebook',
         HttpStatus.BAD_REQUEST,
       );
     }
